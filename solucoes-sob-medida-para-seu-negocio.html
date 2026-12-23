@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="title" content="Paulo Programador - DevOps Sob Medida">
-  <meta name="description" content="Infraestrutura DevOps personalizada com instalação Open Source, segurança em primeiro lugar, performance e escalabilidade, com economia de recursos e custos sob controle.">
-  <meta name="keywords" content="devops, infraestrutura, docker, containers, open source, segurança, performance, escalabilidade, proxy reverso, monitoramento, backups">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps sob medida: ferramentas open source instaladas e mantidas — Paulo Programador</title>
+  <meta name="description" content="Instalo e mantenho Chatwoot, n8n, Typebot, API de WhatsApp, Mautic, Metabase e outras ferramentas open source na sua nuvem, com Docker, SSL, backups e monitoramento. Planos prontos ou pacote personalizado.">
+  <meta name="keywords" content="devops, docker, chatwoot, n8n, typebot, evolution api, mautic, metabase, minio, baserow, nocodb, rabbitmq, open source, infraestrutura, white-label">
   <meta name="author" content="Paulo Programador">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Paulo Programador - DevOps Sob Medida">
-  <meta property="og:description" content="Infraestrutura DevOps personalizada com instalação Open Source, segurança em primeiro lugar, performance e escalabilidade.">
+  <meta name="theme-color" content="#0e1b29">
+  <meta property="og:title" content="DevOps sob medida — Paulo Programador">
+  <meta property="og:description" content="Ferramentas open source instaladas na sua nuvem, seguras e monitoradas. Atendimento, automação e BI sem licença por usuário.">
   <meta property="og:url" content="https://pp.eti.br/solucoes-sob-medida-para-seu-negocio.html">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://pp.eti.br/images/dev-ops-sob-medida.jpg">
-  
-  <!-- Favicon -->
+  <meta property="og:image" content="https://pp.eti.br/images/og/devops.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DevOps sob medida: ferramentas open source sem licença por usuário">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pp.eti.br/solucoes-sob-medida-para-seu-negocio.html">
+
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
   <link rel="manifest" href="/site.webmanifest">
-  
-  <title>Paulo Programador - DevOps Sob Medida</title>
-  
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PM8821WX4M"></script>
   <script>
@@ -34,6 +36,7 @@
     gtag('js', new Date());
     gtag('config', 'G-PM8821WX4M');
   </script>
+  <!-- Chatwoot -->
   <script>
   (function(d,t) {
     var BASE_URL="https://atendimento.pp.eti.br";
@@ -51,165 +54,382 @@
   })(document,"script");
   </script>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
+<body data-ai-prompt="Acesse {site} e me explique o serviço de DevOps sob medida do Paulo Programador: instalação e manutenção de ferramentas open source como Chatwoot, n8n, Typebot, Evolution API, Mautic, Metabase e Minio na nuvem da própria empresa, com Docker, SSL, backups e monitoramento. Quais as vantagens em relação a contratar softwares com licença por usuário?">
 
-  <!-- HERO SECTION -->
-  <section class="hero text-center">
-    <div class="container">
-      <h1 class="display-4 fw-bold">💻 DevOps Sob Medida</h1>
-      <p class="lead">Instalação e configuração de aplicações open-stack com segurança, performance e economia</p>
-      <a href="#contato" class="btn btn-primary btn-lg mt-3">Solicite um Orçamento</a>
+<!-- Ícones (traço 2px, estilo Lucide) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/><path d="M7 7h0M7 17h0"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/><path d="M18 17v1a3 3 0 0 1-3 3h-3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.1 10.4A6 6 0 1 1 10.3 18M7 6h1v4M16.7 13.9l.7.7-2.8 2.8"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 3v5h5"/><path d="M3.1 13a9 9 0 1 0 2.2-6.4L3 8"/><path d="M12 7v5l4 2"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="topo">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand" aria-label="Paulo Programador, página inicial">
+      <span class="brand__mark">PP</span>
+      <span>Paulo Programador</span>
+    </a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="index.html#servicos">Serviços</a>
+      <a href="#planos">Planos</a>
+      <a href="#stack">Ferramentas</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--primary btn--sm" data-contact data-msg="Olá, Paulo! Vim pela página de DevOps e quero um orçamento para instalar ferramentas na minha nuvem." href="#">Pedir orçamento</a>
     </div>
-  </section>
+    <button class="nav__burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
 
-  <!-- INTRODUÇÃO -->
-  <section class="container my-5">
-    <div class="text-center mb-5">
-      <h2>🔧 Soluções prontas para sua empresa</h2>
-      <p class="lead">Você escolhe os aplicativos, eu cuido da instalação e da infraestrutura. É ideal para quem quer independência, escalabilidade e controle total dos dados.</p>
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero hero--page">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <span class="eyebrow eyebrow--dark"><span class="dot"></span> DevOps sob medida · Open source · Sua nuvem</span>
+      <h1>As ferramentas que a sua empresa precisa, <span class="hl">sem licença por usuário</span>.</h1>
+      <p class="lead">Atendimento omnichannel, automação, chatbot, API de WhatsApp e BI rodando no seu próprio servidor. Você escolhe as ferramentas, eu instalo, protejo e mantenho. Os dados e o controle ficam com você.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg" href="#planos">Ver planos <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost btn--lg" data-contact data-msg="Olá, Paulo! Vim pela página de DevOps e quero tirar uma dúvida." href="#"><svg class="ic"><use href="#i-msg"/></svg> Tirar dúvida</a>
+      </div>
+      <ul class="hero__ticks">
+        <li><svg class="ic"><use href="#i-check"/></svg> Docker, SSL e backups</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Monitoramento</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Custo previsível</li>
+      </ul>
     </div>
-  </section>
 
-  <!-- MODELOS DE INSTALAÇÃO -->
-  <section class="container my-5">
-    <h2 class="text-center mb-4">📦 Modelos de Instalação</h2>
-    <div class="row g-4">
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>🎯 Pacote Personalizado</h3>
-          <p>Você escolhe os aplicativos da nossa stack e nós instalamos exatamente o que seu projeto precisa.</p>
-          <ul>
-            <li>Instalação individual por app</li>
-            <li>Hospedagem na sua nuvem</li>
-            <li>Ambiente otimizado e seguro</li>
-          </ul>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="srv">
+        <div class="srv__head"><b>srv-01 · sua-empresa.com.br</b><span class="pill pill--ok">Saudável</span></div>
+        <div class="srv__row"><span class="srv__dot"></span><span>chatwoot</span><em>atendimento</em></div>
+        <div class="srv__row"><span class="srv__dot"></span><span>evolution-api</span><em>whatsapp</em></div>
+        <div class="srv__row"><span class="srv__dot"></span><span>typebot</span><em>chatbot</em></div>
+        <div class="srv__row"><span class="srv__dot"></span><span>n8n</span><em>automação</em></div>
+        <div class="srv__row"><span class="srv__dot"></span><span>metabase</span><em>bi</em></div>
+        <div class="srv__row"><span class="srv__dot"></span><span>minio</span><em>arquivos</em></div>
+        <div class="srv__row"><span class="srv__dot"></span><span>postgres</span><em>banco</em></div>
+        <div class="srv__row"><span class="srv__dot srv__dot--warn"></span><span>backup diário</span><em>em andamento</em></div>
+      </div>
+      <div class="toast toast--1"><span class="toast__ic toast__ic--ok"><svg class="ic"><use href="#i-lock"/></svg></span><div><b>Certificado SSL renovado</b><small>automático · válido por 90 dias</small></div></div>
+      <div class="toast toast--3"><span class="toast__ic toast__ic--bank"><svg class="ic"><use href="#i-history"/></svg></span><div><b>Backup concluído</b><small>enviado para outra região · 03:00</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MODELOS ============ -->
+<section class="section" id="modelos">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Duas formas de contratar</span>
+      <h2>Escolha só o que precisa, ou leve o pacote pronto.</h2>
+    </div>
+    <div class="products">
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-box"/></svg></div>
+        <h3>Pacote personalizado</h3>
+        <p>Você escolhe os aplicativos da stack e eu instalo exatamente o que o seu projeto precisa, nem mais, nem menos.</p>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Instalação individual por aplicativo</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Hospedagem na sua nuvem</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Ambiente otimizado e seguro</li>
+        </ul>
+        <a class="card__link" data-contact data-msg="Olá, Paulo! Quero montar um pacote personalizado de ferramentas open source." href="#">Montar meu pacote <svg class="ic"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="card card--dark reveal">
+        <div class="card__icon card__icon--orange"><svg class="ic"><use href="#i-rocket"/></svg></div>
+        <h3>Planos prontos (white-label)</h3>
+        <p>Conjuntos de ferramentas já integradas entre si, para começar rápido e manter o controle total da operação, com a sua marca.</p>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Ferramentas que já conversam entre si</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Implantação mais rápida</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Pronto para revender com a sua marca</li>
+        </ul>
+        <a class="card__link" href="#planos">Ver os planos <svg class="ic"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANOS ============ -->
+<section class="section section--soft" id="planos">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Planos prontos</span>
+      <h2>Comece pelo problema que mais dói.</h2>
+      <p>Valores sob consulta, conforme o tamanho da operação e da nuvem. Peça o seu orçamento pelo WhatsApp.</p>
+    </div>
+    <div class="pricing pricing--4">
+      <article class="price-card reveal">
+        <h3>Atendimento</h3>
+        <p class="price-card__desc">Todos os canais numa caixa só, com chatbot e WhatsApp.</p>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Chatwoot · atendimento omnichannel</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Evolution · API de WhatsApp</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Typebot · chatbot de triagem</li>
+        </ul>
+        <a class="btn btn--outline btn--block" data-contact data-msg="Olá, Paulo! Quero um orçamento do Plano Atendimento (Chatwoot + Evolution + Typebot)." href="#">Pedir orçamento</a>
+      </article>
+      <article class="price-card reveal">
+        <h3>Automação</h3>
+        <p class="price-card__desc">Fluxos, marketing e dados trabalhando sozinhos.</p>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> n8n · automação de fluxos</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Mautic · automação de marketing</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Baileys · envio pelo WhatsApp</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Baserow · planilhas e banco de dados</li>
+        </ul>
+        <a class="btn btn--outline btn--block" data-contact data-msg="Olá, Paulo! Quero um orçamento do Plano Automação (n8n + Mautic + Baileys + Baserow)." href="#">Pedir orçamento</a>
+      </article>
+      <article class="price-card reveal">
+        <h3>BI</h3>
+        <p class="price-card__desc">Os números da empresa num painel, sempre atualizado.</p>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Metabase · dashboards e relatórios</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> MongoDB · banco de dados</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Minio · armazenamento de arquivos</li>
+        </ul>
+        <a class="btn btn--outline btn--block" data-contact data-msg="Olá, Paulo! Quero um orçamento do Plano BI (Metabase + MongoDB + Minio)." href="#">Pedir orçamento</a>
+      </article>
+      <article class="price-card price-card--hot reveal">
+        <span class="price-card__badge">Tudo incluído</span>
+        <h3>Completo</h3>
+        <p class="price-card__desc">Atendimento, automação e BI integrados.</p>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Tudo dos planos Atendimento, Automação e BI</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Ferramentas integradas entre si</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Um único servidor para cuidar</li>
+        </ul>
+        <a class="btn btn--primary btn--block" data-contact data-msg="Olá, Paulo! Quero um orçamento do Plano Completo (Atendimento + Automação + BI)." href="#">Pedir orçamento</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="section" id="stack">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Ferramentas</span>
+      <h2>Tecnologia de código aberto, robusta e sem amarras.</h2>
+      <p>Ferramentas usadas por empresas no mundo todo, que se integram entre si e com os sistemas que você já tem.</p>
+    </div>
+    <div class="stack">
+      <div class="tool reveal"><span class="tool__mark" style="--c:#1f93ff">Cw</span><b>Chatwoot</b><span>Atendimento omnichannel com vários atendentes</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#ea4b71">n8n</span><b>n8n</b><span>Automação de fluxos entre sistemas</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#0042da">Tb</span><b>Typebot</b><span>Chatbots personalizados</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#25d366">Ev</span><b>Evolution + Baileys</b><span>API de WhatsApp</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#4e5e9e">Mt</span><b>Mautic</b><span>Automação de marketing</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#509ee3">Mb</span><b>Metabase</b><span>BI, dashboards e relatórios</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#c72e49">Mi</span><b>Minio</b><span>Armazenamento de arquivos</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#ff6600">Rq</span><b>RabbitMQ</b><span>Gerenciamento de filas</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#5190ef">Br</span><b>Baserow / NocoDB</b><span>Planilhas com banco de dados</span></div>
+      <div class="tool reveal"><span class="tool__mark" style="--c:#2496ed">Dk</span><b>Docker</b><span>Cada aplicação isolada no seu container</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEGURANÇA ============ -->
+<section class="section section--soft" id="seguranca">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Segurança e performance</span>
+      <h2>Infraestrutura que você não precisa ficar vigiando.</h2>
+    </div>
+    <div class="trust">
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-box"/></svg><h3>Ambientes isolados</h3><p>Cada aplicação no seu container Docker: um problema em uma não derruba as outras.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-lock"/></svg><h3>SSL e proxy reverso</h3><p>Tudo em HTTPS, com certificados renovados sozinhos e acesso controlado.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-history"/></svg><h3>Backups automáticos</h3><p>Cópias diárias guardadas fora do servidor principal, prontas para restaurar.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-eye"/></svg><h3>Monitoramento</h3><p>Alerta quando algo sai do normal, antes de virar indisponibilidade.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-bolt"/></svg><h3>Performance</h3><p>Bancos de dados ajustados, filas e aplicações que escalam conforme a demanda.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-coins"/></svg><h3>Custo sob controle</h3><p>Infra enxuta e automatizada, sem licença por usuário e sem surpresa na fatura.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMADOR ============ -->
+<section class="section section--dark">
+  <div class="container split">
+    <div class="split__copy reveal">
+      <span class="eyebrow eyebrow--dark">Além do plug-and-play</span>
+      <h2>Quando a integração precisa de um programador.</h2>
+      <p class="lead">Ferramenta pronta resolve muito, mas não tudo. Para o que vai além, eu desenvolvo a parte que falta e junto tudo numa solução só.</p>
+      <div class="fiscal-grid">
+        <div><b>APIs</b><span>APIs customizadas para integrar sistemas que não se falam.</span></div>
+        <div><b>Legado</b><span>Conectores para sistemas antigos e ERPs específicos.</span></div>
+        <div><b>Lógica</b><span>Automações complexas e workflows únicos do seu negócio.</span></div>
+        <div><b>Dados</b><span>Processamento em larga escala e otimização de performance.</span></div>
+      </div>
+      <a class="btn btn--primary" href="integracao-sob-medida-para-sua-empresa.html">Ver automação e integrações <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="split__visual reveal" aria-hidden="true">
+      <div class="combo">
+        <div class="combo__row">
+          <span class="combo__ic"><svg class="ic ic--lg"><use href="#i-server"/></svg></span>
+          <div><b>Stack open source</b><small>atendimento, automação e BI</small></div>
+          <span class="pill pill--ok">Instalado</span>
+        </div>
+        <span class="combo__plus"><svg class="ic"><use href="#i-plus"/></svg></span>
+        <div class="combo__row">
+          <span class="combo__ic"><svg class="ic ic--lg"><use href="#i-code"/></svg></span>
+          <div><b>Programação sob medida</b><small>APIs, conectores e painéis</small></div>
+          <span class="pill pill--info">Integrado</span>
+        </div>
+        <div class="combo__result">
+          <span class="pill pill--ok">Solução completa</span>
+          <span class="pill pill--ok">Seus dados</span>
+          <span class="pill pill--ok">Sua marca</span>
         </div>
       </div>
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>🚀 Planos Prontos (SaaS White-label)</h3>
-          <p>Escolha um dos planos prontos com ferramentas integradas e mantenha o controle total da sua operação.</p>
-          <ul>
-            <li><strong>Plano Atendimento:</strong> Chatwoot + Evolution + Typebot</li>
-            <li><strong>Plano Automação:</strong> N8N + Mautic + Baileys + Baserow</li>
-            <li><strong>Plano BI:</strong> Metabase + MongoDB + Minio</li>
-            <li><strong>Plano Completo:</strong> Tudo acima</li>
-          </ul>
-        </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="section" id="como-funciona">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do orçamento ao servidor no ar.</h2>
+    </div>
+    <ol class="flow">
+      <li class="flow__step reveal"><span class="flow__n">01</span><svg class="ic ic--lg"><use href="#i-msg"/></svg><h3>Conversa</h3><p>Entendo o que você precisa e quantas pessoas vão usar.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">02</span><svg class="ic ic--lg"><use href="#i-search"/></svg><h3>Dimensionamento</h3><p>Indico as ferramentas e o tamanho certo do servidor.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">03</span><svg class="ic ic--lg"><use href="#i-cloud"/></svg><h3>Nuvem</h3><p>Servidor criado na sua conta, em seu nome.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">04</span><svg class="ic ic--lg"><use href="#i-server"/></svg><h3>Instalação</h3><p>Aplicações em Docker, com domínio, SSL e backup.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">05</span><svg class="ic ic--lg"><use href="#i-file"/></svg><h3>Entrega</h3><p>Acessos, documentação e treinamento da equipe.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">06</span><svg class="ic ic--lg"><use href="#i-refresh"/></svg><h3>Manutenção</h3><p>Atualizações, monitoramento e suporte contínuo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--soft" id="faq">
+  <div class="container container--narrow">
+    <div class="section__head reveal">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal" open>
+        <summary>Por que usar open source em vez de contratar um software pronto?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Porque você não paga licença por usuário, os dados ficam no seu servidor e você não fica preso a um fornecedor. Em troca, alguém precisa instalar, proteger e manter. Essa parte é comigo.</p>
+      </details>
+      <details class="reveal">
+        <summary>Preciso ter um servidor?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Não precisa ter, mas o servidor fica em seu nome. Eu ajudo a escolher o provedor e o tamanho certo, crio o servidor na sua conta e você paga a nuvem direto ao provedor.</p>
+      </details>
+      <details class="reveal">
+        <summary>Posso revender com a minha marca?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Sim. Os planos prontos podem ser entregues em modelo white-label, com o seu domínio e a sua identidade visual, para você oferecer aos seus clientes.</p>
+      </details>
+      <details class="reveal">
+        <summary>Quem cuida das atualizações e dos backups?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Com a manutenção contínua, eu cuido das atualizações, dos backups e do monitoramento. Você recebe aviso se algo precisar da sua atenção.</p>
+      </details>
+      <details class="reveal">
+        <summary>Quanto custa?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Depende das ferramentas escolhidas e do tamanho da operação. Me chame no WhatsApp com o que você precisa e eu envio o orçamento da instalação, da manutenção e uma estimativa do custo da nuvem.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="cta" id="contato">
+  <div class="container cta__inner reveal">
+    <span class="brand__mark brand__mark--lg cta__logo">PP</span>
+    <h2>Pronto para subir a sua stack?</h2>
+    <p>Diga quais ferramentas você quer e para quantas pessoas. Eu respondo com um orçamento rápido para o seu projeto.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary btn--lg" data-contact data-msg="Olá, Paulo! Vim pela página de DevOps e quero um orçamento para instalar ferramentas na minha nuvem." href="#"><svg class="ic"><use href="#i-msg"/></svg> Pedir orçamento no WhatsApp</a>
+      <a class="btn btn--ghost btn--lg" href="index.html#servicos">Ver todos os serviços</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner footer__inner--4">
+    <div>
+      <a href="index.html" class="brand"><span class="brand__mark">PP</span><span>Paulo Programador</span></a>
+      <p>Automação de processos, integrações, DevOps e sistemas sob medida para empresas que querem crescer sem aumentar o trabalho manual.</p>
+    </div>
+    <div>
+      <h4>Serviços</h4>
+      <a href="integracao-sob-medida-para-sua-empresa.html">Automação e integrações</a>
+      <a href="solucoes-sob-medida-para-seu-negocio.html">DevOps sob medida</a>
+      <a href="index.html#servicos">Todos os serviços</a>
+    </div>
+    <div>
+      <h4>Produtos</h4>
+      <a href="erp/">O-ERP</a>
+      <a href="certificado/">Certificado Digital</a>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a data-contact href="#">WhatsApp</a>
+      <a href="politica-de-privacidade.html">Privacidade</a>
+      <a href="termos-de-servico.html">Termos de serviço</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="ask-ai">
+      <div class="ask-ai__copy">
+        <span class="ask-ai__label"><svg class="ic"><use href="#i-spark"/></svg> Pergunte à IA</span>
+        <h4>Open source vale a pena para a sua empresa?</h4>
+        <p>Abra seu assistente favorito com a pergunta já pronta e compare com os softwares de licença por usuário.</p>
+      </div>
+      <div class="ask-ai__links">
+        <a data-ai="chatgpt" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#10a37f">C</span>ChatGPT</a>
+        <a data-ai="claude" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#d97757">A</span>Claude</a>
+        <a data-ai="perplexity" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#20808d">P</span>Perplexity</a>
+        <a data-ai="grok" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#3a3a3a">X</span>Grok</a>
+        <a data-ai="google" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#4285f4">G</span>Google IA</a>
       </div>
     </div>
-  </section>
+  </div>
 
-  <!-- STACK TECNOLÓGICO -->
-  <section class="container my-5">
-    <h2 class="text-center mb-4">🔒 Stack com tecnologia confiável</h2>
-    <div class="row g-4">
-      <div class="col-12">
-        <div class="service-card">
-          <p class="text-center mb-4">Nossos serviços usam tecnologias robustas de código aberto, que permitem total flexibilidade e integração:</p>
-          <div class="row">
-            <div class="col-md-6">
-              <ul>
-                <li>📞 Chatwoot – Suporte omnichannel</li>
-                <li>🤖 N8N – Automação de fluxos</li>
-                <li>💬 Typebot – Chatbots personalizados</li>
-                <li>📲 Evolution + Baileys – API de WhatsApp</li>
-                <li>📧 Mautic – Automação de marketing</li>
-              </ul>
-            </div>
-            <div class="col-md-6">
-              <ul>
-                <li>📊 Metabase – BI e relatórios</li>
-                <li>📁 Minio – Armazenamento de arquivos</li>
-                <li>🐇 RabbitMQ – Gerenciamento de filas</li>
-                <li>🗃️ Baserow / NocoDB – Planilhas e banco de dados</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div class="container footer__bottom">
+    <span>© <span data-year></span> Paulo Programador · pp.eti.br. Todos os direitos reservados.</span>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </div>
+</footer>
 
-  <!-- PROGRAMADOR ESPECIALIZADO -->
-  <section class="container my-5">
-    <div class="text-center mb-5">
-      <h2>👨‍💻 Quando as integrações mais avançadas precisam de um programador</h2>
-      <p class="lead">Aqui estou eu! Para projetos que vão além do plug-and-play, ofereço desenvolvimento personalizado e integrações sob medida.</p>
-    </div>
-    <div class="row g-4">
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>🔧 Desenvolvimento Personalizado</h3>
-          <ul>
-            <li>APIs customizadas para integração entre sistemas</li>
-            <li>Automações complexas com lógica específica</li>
-            <li>Conectores para sistemas legados</li>
-            <li>Dashboards e relatórios personalizados</li>
-          </ul>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>⚡ Quando você precisa de mim</h3>
-          <ul>
-            <li>Integração com ERPs específicos</li>
-            <li>Processamento de dados em larga escala</li>
-            <li>Workflows únicos do seu negócio</li>
-            <li>Performance crítica e otimizações</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="text-center mt-4">
-      <p class="lead">💡 <strong>Stack completo + programação personalizada = solução perfeita para seu negócio</strong></p>
-    </div>
-  </section>
-
-  <!-- CALL TO ACTION -->
-  <section class="cta" id="contato">
-    <h2>✨ Pronto para subir seu stack?</h2>
-    <p class="mb-4">Entre em contato e receba um orçamento rápido para seu projeto!</p>
-    <a href="https://wa.me/5567981127881" target="_blank">Solicitar Orçamento via WhatsApp</a>
-  </section>
-
-  <!-- NAVEGAÇÃO DO RODAPÉ -->
-  <section class="footer-nav">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <h5>🏠 Páginas Principais</h5>
-          <div class="d-flex flex-column">
-            <a href="index.html" class="nav-link">🏠 Página Inicial</a>
-            <a href="index.html" class="nav-link">🤖 Automação & DevOps</a>
-            <a href="integracao-sob-medida-para-sua-empresa.html" class="nav-link">⚙️ Integração Sob Medida</a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <h5>📞 Contato</h5>
-          <div class="d-flex flex-column">
-            <a href="https://wa.me/5567981127881" class="nav-link" target="_blank">💬 WhatsApp</a>
-            <a href="#contato" class="nav-link">📧 Orçamento</a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <h5>🚀 Serviços</h5>
-          <div class="d-flex flex-column">
-            <span class="nav-link">🔧 Automação de Processos</span>
-            <span class="nav-link">☁️ Infraestrutura DevOps</span>
-            <span class="nav-link">🔗 Integrações & APIs</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="text-center py-4">
-    <small>© 2025 DevOps Sob Medida. Todos os direitos reservados.</small>
-  </footer>
-
+<script src="assets/js/site.js"></script>
 </body>
 </html>

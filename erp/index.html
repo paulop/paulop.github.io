@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O-ERP — Vendas, notas fiscais, financeiro e cobrança num só sistema</title>
+  <meta name="description" content="O-ERP é o sistema de gestão que vende, emite nota, cobra e dá baixa sozinho. Vendas, PDV offline com NFC-e, NF-e, NFS-e, MDF-e, estoque, financeiro, conciliação bancária, boleto com Pix e cobrança por WhatsApp.">
+  <meta name="theme-color" content="#0e1b29">
+  <meta property="og:title" content="O-ERP — o ERP que vende, emite e cobra por você">
+  <meta property="og:description" content="Vendas, PDV, notas fiscais, estoque, financeiro e cobrança automática por WhatsApp em um só lugar.">
+  <meta property="og:image" content="https://pp.eti.br/images/og/erp.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="O-ERP: o ERP que vende, emite e cobra por você">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://pp.eti.br/erp/">
+  <link rel="canonical" href="https://pp.eti.br/erp/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Ícones (traço 2px, estilo Lucide) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l3-2 3 2 3-2 3 2 3-2 1 .7V2l-1 .7-3-2-3 2-3-2-3 2-3-2z"/><path d="M8 7h8M8 11h8M8 15h5"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3v3a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 1 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 4h14v12H1zM15 9h4l3 3v4h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="m1 1 22 22M16.7 11.1A11 11 0 0 1 19 12.6M5 12.6a11 11 0 0 1 5.2-2.5M10.7 5A16 16 0 0 1 22.6 9M1.4 9a16 16 0 0 1 4.3-2.7M8.5 16.1a5 5 0 0 1 7 0M12 20h0"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+    <symbol id="i-contact" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17a3.5 3.5 0 0 1 7 0M15 9h3M15 13h3"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h0"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 3v5h5"/><path d="M3.1 13a9 9 0 1 0 2.2-6.4L3 8"/><path d="M12 7v5l4 2"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="topo">
+  <div class="container nav__inner">
+    <a href="#topo" class="brand" aria-label="O-ERP, início">
+      <img src="assets/img/logo-icon.png" alt="" width="34" height="34">
+      <span>O-ERP</span>
+    </a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#recursos">Recursos</a>
+      <a href="#fiscal">Fiscal</a>
+      <a href="#cobranca">Cobrança</a>
+      <a href="#segmentos">Para quem</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="link-muted" data-app="/login" href="#">Entrar</a>
+      <a class="btn btn--primary btn--sm" data-app="/registrar" href="#">Testar grátis</a>
+    </div>
+    <button class="nav__burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <span class="eyebrow eyebrow--dark"><span class="dot"></span> Vendas · Notas fiscais · Financeiro · Cobrança</span>
+      <h1>O ERP que <span class="hl">vende, emite e cobra</span> enquanto você cuida do negócio.</h1>
+      <p class="lead">Do orçamento à baixa no banco, sem planilha e sem retrabalho. O O-ERP emite a nota em um clique, gera o boleto com Pix, avisa o cliente pelo WhatsApp e dá baixa sozinho quando o pagamento cai.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg" data-app="/registrar" href="#">Começar teste grátis <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="#como-funciona">Ver como funciona</a>
+      </div>
+      <ul class="hero__ticks">
+        <li><svg class="ic"><use href="#i-check"/></svg> NF-e, NFC-e, NFS-e e MDF-e</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> PDV que funciona sem internet</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> No computador e no celular</li>
+      </ul>
+    </div>
+
+    <!-- Mockup do painel -->
+    <div class="hero__visual" aria-label="Exemplo do painel do O-ERP">
+      <div class="mock">
+        <div class="mock__bar">
+          <span></span><span></span><span></span>
+          <div class="mock__url">o-erp · Painel</div>
+        </div>
+        <div class="mock__body">
+          <aside class="mock__side" aria-hidden="true">
+            <i class="on"></i><i></i><i></i><i></i><i></i><i></i>
+          </aside>
+          <div class="mock__main">
+            <div class="mock__kpis">
+              <div class="kpi"><small>Saldo em contas</small><b data-count="84320" data-prefix="R$ ">R$ 84.320</b><em class="up">▲ 12% no mês</em></div>
+              <div class="kpi"><small>A receber (7 dias)</small><b data-count="23940" data-prefix="R$ ">R$ 23.940</b><em>38 faturas</em></div>
+              <div class="kpi"><small>Vendas hoje</small><b data-count="47">47</b><em class="up">▲ 9 vs. ontem</em></div>
+            </div>
+            <div class="mock__chart">
+              <div class="mock__chart-head"><b>Receitas x despesas</b><span><i class="lg lg--in"></i>Receitas <i class="lg lg--out"></i>Despesas</span></div>
+              <div class="bars">
+                <div class="bar"><i style="--h:52%"></i><i style="--h:34%"></i></div>
+                <div class="bar"><i style="--h:61%"></i><i style="--h:38%"></i></div>
+                <div class="bar"><i style="--h:48%"></i><i style="--h:41%"></i></div>
+                <div class="bar"><i style="--h:70%"></i><i style="--h:36%"></i></div>
+                <div class="bar"><i style="--h:66%"></i><i style="--h:44%"></i></div>
+                <div class="bar"><i style="--h:82%"></i><i style="--h:40%"></i></div>
+                <div class="bar"><i style="--h:91%"></i><i style="--h:43%"></i></div>
+              </div>
+            </div>
+            <div class="mock__rows">
+              <div class="row"><span class="pill pill--ok">Paga</span><span>Venda #1284 · Auto Center Silva</span><b>R$ 1.870,00</b></div>
+              <div class="row"><span class="pill pill--info">Boleto</span><span>Assinatura · Plano Pro</span><b>R$ 249,90</b></div>
+              <div class="row"><span class="pill pill--warn">Vence hoje</span><span>Fatura #883 · Mercado Bom Preço</span><b>R$ 612,40</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="toast toast--1"><span class="toast__ic toast__ic--ok"><svg class="ic"><use href="#i-check"/></svg></span><div><b>NF-e autorizada</b><small>Nota 1.284 · SEFAZ · agora</small></div></div>
+      <div class="toast toast--2"><span class="toast__ic toast__ic--wa"><svg class="ic"><use href="#i-msg"/></svg></span><div><b>Lembrete enviado</b><small>WhatsApp · fatura vence amanhã</small></div></div>
+      <div class="toast toast--3"><span class="toast__ic toast__ic--bank"><svg class="ic"><use href="#i-bank"/></svg></span><div><b>Boleto pago, baixa feita</b><small>R$ 612,40 · tarifa lançada</small></div></div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="integrations">
+      <span>Conectado com</span>
+      <ul>
+        <li>SEFAZ</li>
+        <li>NFS-e Nacional</li>
+        <li>Pix</li>
+        <li>Sicredi</li>
+        <li>InfinitePay</li>
+        <li>WhatsApp</li>
+        <li>Receita (CNPJ)</li>
+        <li>Consulta de placa</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NÚMEROS ============ -->
+<section class="stats">
+  <div class="container stats__grid">
+    <div class="stat reveal"><b>4</b><span>tipos de nota emitidos:<br>NF-e, NFC-e, NFS-e e MDF-e</span></div>
+    <div class="stat reveal"><b>31</b><span>relatórios prontos, com<br>DRE e fluxo de caixa</span></div>
+    <div class="stat reveal"><b>3</b><span>formas de cobrar com baixa<br>automática: boleto, Pix e cartão</span></div>
+    <div class="stat reveal"><b>1 h</b><span>é o intervalo da busca das<br>notas recebidas na SEFAZ</span></div>
+  </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="section" id="como-funciona">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Tudo conectado</span>
+      <h2>Uma venda. Seis tarefas que você não precisa mais fazer.</h2>
+      <p>No O-ERP cada etapa alimenta a próxima. O que antes exigia três sistemas, uma planilha e um lembrete no celular acontece num fluxo só.</p>
+    </div>
+
+    <ol class="flow">
+      <li class="flow__step reveal">
+        <span class="flow__n">01</span>
+        <svg class="ic ic--lg"><use href="#i-pen"/></svg>
+        <h3>Orçamento</h3>
+        <p>O cliente recebe um link, escolhe os opcionais e assina na tela. A assinatura aprova a venda.</p>
+      </li>
+      <li class="flow__step reveal">
+        <span class="flow__n">02</span>
+        <svg class="ic ic--lg"><use href="#i-box"/></svg>
+        <h3>Estoque</h3>
+        <p>Itens reservados na aprovação e baixados na entrega, parcial ou total.</p>
+      </li>
+      <li class="flow__step reveal">
+        <span class="flow__n">03</span>
+        <svg class="ic ic--lg"><use href="#i-receipt"/></svg>
+        <h3>Nota fiscal</h3>
+        <p>NF-e dos produtos e NFS-e dos serviços saem da própria venda, com DANFE e XML guardados.</p>
+      </li>
+      <li class="flow__step reveal">
+        <span class="flow__n">04</span>
+        <svg class="ic ic--lg"><use href="#i-wallet"/></svg>
+        <h3>Cobrança</h3>
+        <p>Boleto com Pix ou link de cartão gerado na hora, e o cliente avisado pelo WhatsApp.</p>
+      </li>
+      <li class="flow__step reveal">
+        <span class="flow__n">05</span>
+        <svg class="ic ic--lg"><use href="#i-bank"/></svg>
+        <h3>Baixa</h3>
+        <p>O banco confirma, o O-ERP dá baixa na receita e lança a tarifa como despesa.</p>
+      </li>
+      <li class="flow__step reveal">
+        <span class="flow__n">06</span>
+        <svg class="ic ic--lg"><use href="#i-percent"/></svg>
+        <h3>Comissão</h3>
+        <p>Venda paga gera a comissão do vendedor, que entra no fechamento do período.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ RECURSOS (BENTO) ============ -->
+<section class="section section--soft" id="recursos">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Recursos</span>
+      <h2>Um sistema só, do balcão ao contador.</h2>
+      <p>Módulos que conversam entre si, com permissões por usuário e histórico de cada alteração.</p>
+    </div>
+
+    <div class="bento">
+      <article class="card card--wide card--feature reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-cart"/></svg></div>
+        <h3>Vendas e orçamentos com assinatura digital</h3>
+        <p>Acompanhe cada venda num quadro de etapas, do orçamento à finalização. Envie o orçamento por link com senha, deixe o cliente escolher os itens opcionais e assinar pelo celular.</p>
+        <div class="kanban" aria-hidden="true">
+          <div class="kanban__col"><small>Orçamento</small><i></i><i></i><i class="short"></i></div>
+          <div class="kanban__col"><small>Aprovado</small><i class="acc"></i><i></i></div>
+          <div class="kanban__col"><small>Em execução</small><i></i><i class="short"></i></div>
+          <div class="kanban__col"><small>Concluída</small><i class="ok"></i></div>
+        </div>
+      </article>
+
+      <article class="card card--tall card--dark reveal">
+        <div class="card__icon card__icon--orange"><svg class="ic"><use href="#i-wifi-off"/></svg></div>
+        <h3>PDV que não para quando a internet cai</h3>
+        <p>Venda de balcão com NFC-e em contingência e impressão direta na térmica. Quando a conexão volta, tudo sincroniza sozinho: estoque, caixa e financeiro.</p>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Abertura e fechamento de caixa com conferência</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Reforço, sangria e várias formas de pagamento na mesma venda</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Certificado entregue cifrado só ao computador autorizado</li>
+        </ul>
+        <div class="sync" aria-hidden="true">
+          <span class="sync__dot"></span> <span>Offline · 12 vendas aguardando</span>
+          <span class="sync__bar"><i></i></span>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-bank"/></svg></div>
+        <h3>Financeiro e conciliação</h3>
+        <p>Contas a pagar e a receber, parcelas, transferências e extrato por conta. Importe o OFX do banco e o O-ERP casa os lançamentos sozinho.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-box"/></svg></div>
+        <h3>Estoque e compras</h3>
+        <p>Importe o XML da nota do fornecedor e o estoque, o custo médio e as contas a pagar se atualizam. Inventário em lote e alerta de estoque mínimo.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-repeat"/></svg></div>
+        <h3>Assinaturas recorrentes</h3>
+        <p>Planos, período de teste, link de contratação e faturas geradas todo mês. Atrasou, bloqueia; pagou, libera.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-percent"/></svg></div>
+        <h3>Comissões e revendedores</h3>
+        <p>Comissão por item para vendedor, prestador ou revendedor, com estorno automático e fechamento que vira conta a pagar.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-chart"/></svg></div>
+        <h3>Relatórios e painel</h3>
+        <p>31 modelos prontos, DRE e fluxo de caixa mensal e anual, exportação em Excel e PDF e envio agendado por e-mail.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-spark"/></svg></div>
+        <h3>Leitura de documentos com IA</h3>
+        <p>Fotografe um comprovante ou envie um PDF: a IA extrai os dados e preenche o lançamento para você conferir.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-truck"/></svg></div>
+        <h3>Frota e veículos</h3>
+        <p>Consulta de placa, abastecimentos com consumo calculado, manutenções, documentos com vencimento e aviso de revisão.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-contact"/></svg></div>
+        <h3>Clientes e fornecedores</h3>
+        <p>Cadastro preenchido pela consulta de CNPJ, tags, filiais ligadas à matriz, aniversariantes do mês e busca única em todo o sistema.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FISCAL ============ -->
+<section class="section section--dark" id="fiscal">
+  <div class="container split">
+    <div class="split__copy reveal">
+      <span class="eyebrow eyebrow--dark">Fiscal</span>
+      <h2>Nota fiscal sem dor de cabeça, de ponta a ponta.</h2>
+      <p class="lead">Emissão, recebimento e envio ao contador no mesmo lugar. O O-ERP confere as pendências antes de transmitir e recupera a nota quando a SEFAZ não responde.</p>
+      <div class="fiscal-grid">
+        <div><b>NF-e</b><span>Venda de produtos, com rascunho editável, carta de correção e cancelamento.</span></div>
+        <div><b>NFC-e</b><span>Cupom do balcão, com série por terminal e contingência offline.</span></div>
+        <div><b>NFS-e</b><span>Padrão nacional, com ISS retido e retenções descontadas do a receber.</span></div>
+        <div><b>MDF-e</b><span>Manifesto de transporte com encerramento e inclusão de condutor.</span></div>
+      </div>
+      <ul class="checks checks--dark">
+        <li><svg class="ic"><use href="#i-check"/></svg> Notas emitidas contra seu CNPJ chegam sozinhas, de hora em hora, numa caixa de entrada</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Transforme a nota recebida em compra ou despesa com um clique, já com as parcelas</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> ZIP com os XMLs do mês enviado ao contador automaticamente</li>
+      </ul>
+    </div>
+
+    <div class="split__visual reveal" aria-hidden="true">
+      <div class="inbox">
+        <div class="inbox__head">
+          <b>Caixa de entrada fiscal</b>
+          <span class="pill pill--info">3 novas</span>
+        </div>
+        <div class="inbox__row is-new">
+          <div class="doc">NF-e</div>
+          <div><b>Distribuidora Central Ltda</b><small>Nº 45.120 · 18 itens · 2 parcelas</small></div>
+          <span class="price">R$ 7.482,10</span>
+          <button tabindex="-1">Importar</button>
+        </div>
+        <div class="inbox__row is-new">
+          <div class="doc doc--s">NFS-e</div>
+          <div><b>Contabilidade Exata</b><small>Honorários · competência 11/2026</small></div>
+          <span class="price">R$ 890,00</span>
+          <button tabindex="-1">Lançar</button>
+        </div>
+        <div class="inbox__row is-new">
+          <div class="doc">NF-e</div>
+          <div><b>Auto Peças Norte</b><small>Nº 9.833 · 6 itens</small></div>
+          <span class="price">R$ 1.215,60</span>
+          <button tabindex="-1">Importar</button>
+        </div>
+        <div class="inbox__row">
+          <div class="doc doc--ok"><svg class="ic"><use href="#i-check"/></svg></div>
+          <div><b>XMLs de novembro</b><small>Enviados ao contador · 214 notas</small></div>
+          <span class="price muted">ZIP</span>
+          <span class="sent">Enviado</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COBRANÇA / RÉGUA ============ -->
+<section class="section" id="cobranca">
+  <div class="container split split--rev">
+    <div class="split__copy reveal">
+      <span class="eyebrow">Cobrança automática</span>
+      <h2>Menos inadimplência, sem constrangimento.</h2>
+      <p class="lead">Monte uma régua de mensagens uma vez e esqueça. O O-ERP lembra antes do vencimento, cobra depois do atraso e manda o recibo quando o pagamento cai, por WhatsApp ou e-mail.</p>
+      <ul class="checks">
+        <li><svg class="ic"><use href="#i-check"/></svg> Boleto com Pix (Sicredi) e link de Pix ou cartão (InfinitePay)</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Baixa automática com a tarifa lançada como despesa</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Se o WhatsApp falhar, a mensagem vai por e-mail</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Aniversário, boas-vindas e avisos em massa para seus clientes</li>
+      </ul>
+    </div>
+
+    <div class="split__visual reveal" aria-hidden="true">
+      <div class="phone">
+        <div class="phone__notch"></div>
+        <div class="phone__head">
+          <span class="avatar">AC</span>
+          <div><b>Auto Center Silva</b><small>online</small></div>
+        </div>
+        <div class="chat">
+          <span class="chat__day">3 dias antes</span>
+          <div class="bubble">Olá, Marina! Sua fatura de <b>R$ 249,90</b> vence na sexta (15/12). Pague pelo Pix ou boleto: <u>erp.pp.eti.br/pagar/…/883</u></div>
+          <span class="chat__day">No vencimento</span>
+          <div class="bubble">Bom dia, Marina! Lembrete: a fatura vence <b>hoje</b>. O link continua o mesmo 😉</div>
+          <span class="chat__day">Pagamento confirmado</span>
+          <div class="bubble bubble--ok">✅ Recebemos seu pagamento de <b>R$ 249,90</b>. Obrigado! Seu recibo está aqui: <u>erp.pp.eti.br/pagar/…/883</u></div>
+        </div>
+      </div>
+      <div class="rule">
+        <div class="rule__step"><i>−3d</i><span>Lembrete</span></div>
+        <div class="rule__line"></div>
+        <div class="rule__step"><i>0</i><span>Vence hoje</span></div>
+        <div class="rule__line"></div>
+        <div class="rule__step"><i>+3d</i><span>Cobrança</span></div>
+        <div class="rule__line"></div>
+        <div class="rule__step rule__step--ok"><i>✓</i><span>Recibo</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEGMENTOS ============ -->
+<section class="section section--soft" id="segmentos">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Para quem</span>
+      <h2>Feito para quem vende, presta serviço e põe a mão na massa.</h2>
+    </div>
+
+    <div class="tabs reveal">
+      <div class="tabs__list" role="tablist" aria-label="Segmentos">
+        <button role="tab" aria-selected="true" aria-controls="tab-oficina" id="t-oficina"><svg class="ic"><use href="#i-wrench"/></svg> Oficinas e auto centers</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-varejo" id="t-varejo" tabindex="-1"><svg class="ic"><use href="#i-store"/></svg> Comércio e varejo</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-servicos" id="t-servicos" tabindex="-1"><svg class="ic"><use href="#i-brief"/></svg> Serviços e assinaturas</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-frota" id="t-frota" tabindex="-1"><svg class="ic"><use href="#i-truck"/></svg> Frota e transporte</button>
+      </div>
+
+      <div class="tabs__panel" role="tabpanel" id="tab-oficina" aria-labelledby="t-oficina">
+        <div>
+          <h3>Do checklist de entrada à nota da peça e do serviço.</h3>
+          <p>Registre o estado do veículo com fotos e marcação de avarias, mande o orçamento para o cliente assinar no celular e acompanhe o serviço até a entrega.</p>
+          <ul class="checks">
+            <li><svg class="ic"><use href="#i-check"/></svg> Checklist com foto por item e avarias marcadas sobre o desenho do carro</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Cliente vê e assina checklist e orçamento por link e senha</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Histórico de vendas e serviços por veículo, com consulta de placa</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> NF-e das peças e NFS-e da mão de obra na mesma venda</li>
+          </ul>
+        </div>
+        <div class="tabs__art">
+          <div class="car-check">
+            <div class="car-check__head"><b>Checklist de entrada</b><span class="pill pill--ok">Assinado</span></div>
+            <div class="car-check__plate">BRA2E19 · Corolla XEi</div>
+            <svg viewBox="0 0 300 120" class="car-check__svg">
+              <path d="M20 85 Q22 60 60 55 L95 30 Q110 22 140 22 L195 22 Q215 22 230 40 L250 55 Q282 58 284 80 L284 90 L20 90 Z" fill="#eef2f7" stroke="#46637d" stroke-width="2.5"/>
+              <circle cx="78" cy="92" r="16" fill="#fff" stroke="#46637d" stroke-width="2.5"/>
+              <circle cx="228" cy="92" r="16" fill="#fff" stroke="#46637d" stroke-width="2.5"/>
+              <path d="M104 52 L120 33 L160 33 L160 52 Z M170 52 L170 33 L198 33 Q210 33 222 52 Z" fill="#d7e0ea"/>
+              <circle class="dmg" cx="60" cy="70" r="8"/><circle class="dmg" cx="250" cy="68" r="8"/>
+            </svg>
+            <div class="car-check__items">
+              <span><svg class="ic"><use href="#i-check"/></svg> Pneus</span>
+              <span><svg class="ic"><use href="#i-check"/></svg> Faróis</span>
+              <span class="warn">2 avarias</span>
+              <span><svg class="ic"><use href="#i-check"/></svg> 8 fotos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" role="tabpanel" id="tab-varejo" aria-labelledby="t-varejo" hidden>
+        <div>
+          <h3>Balcão rápido, estoque certo e caixa que fecha.</h3>
+          <p>PDV com NFC-e que continua vendendo sem internet, estoque atualizado a cada venda e compra, e caixa conferido no fechamento.</p>
+          <ul class="checks">
+            <li><svg class="ic"><use href="#i-check"/></svg> NFC-e com impressão direta na impressora térmica</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Entrada de mercadoria pelo XML, com custo médio automático</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Alerta de estoque mínimo e inventário em lote</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Dinheiro, Pix, débito e crédito parcelado na mesma venda</li>
+          </ul>
+        </div>
+        <div class="tabs__art">
+          <div class="mini-pdv">
+            <div class="mini-pdv__head"><b>Caixa 01</b><span class="pill pill--ok">Aberto</span></div>
+            <div class="mini-pdv__line"><span>2× Óleo 5W30 1L</span><b>R$ 79,80</b></div>
+            <div class="mini-pdv__line"><span>1× Filtro de ar</span><b>R$ 42,90</b></div>
+            <div class="mini-pdv__line"><span>1× Aditivo radiador</span><b>R$ 27,50</b></div>
+            <div class="mini-pdv__total"><span>Total</span><b>R$ 150,20</b></div>
+            <div class="mini-pdv__pay"><span>Pix R$ 100,00</span><span>Dinheiro R$ 50,20</span></div>
+            <button tabindex="-1">Finalizar e emitir NFC-e</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" role="tabpanel" id="tab-servicos" aria-labelledby="t-servicos" hidden>
+        <div>
+          <h3>Receita recorrente que se cobra sozinha.</h3>
+          <p>Monte planos, mande o link de contratação e deixe o O-ERP gerar as faturas, cobrar, bloquear quem atrasou e liberar quem pagou.</p>
+          <ul class="checks">
+            <li><svg class="ic"><use href="#i-check"/></svg> Link de contratação com escolha de plano e opcionais</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Período de teste com ativação automática</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> NFS-e padrão nacional com retenções</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Revendedores com link próprio e comissão por meses</li>
+          </ul>
+        </div>
+        <div class="tabs__art">
+          <div class="plans-mini">
+            <div class="plans-mini__card"><small>Básico</small><b>R$ 89</b><span>/mês</span></div>
+            <div class="plans-mini__card is-hot"><small>Pro</small><b>R$ 249</b><span>/mês</span><em>mais escolhido</em></div>
+            <div class="plans-mini__foot"><span class="pill pill--ok">142 ativas</span><span class="pill pill--warn">3 em teste</span><span class="pill pill--info">1 bloqueada</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs__panel" role="tabpanel" id="tab-frota" aria-labelledby="t-frota" hidden>
+        <div>
+          <h3>Cada litro, quilômetro e documento sob controle.</h3>
+          <p>Histórico completo de cada veículo e máquina, com consumo calculado, manutenções previstas e o manifesto de transporte emitido no mesmo sistema.</p>
+          <ul class="checks">
+            <li><svg class="ic"><use href="#i-check"/></svg> Abastecimentos com consumo em km/L ou L/h</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> IPVA, licenciamento, seguro e multas com vencimento</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Despesa gerada a partir do registro, já categorizada</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> MDF-e com NF-e do sistema ou de outro emissor</li>
+          </ul>
+        </div>
+        <div class="tabs__art">
+          <div class="fleet">
+            <div class="fleet__row"><b>Volvo FH 540</b><span>2,41 km/L</span><em class="ok">em dia</em></div>
+            <div class="fleet__row"><b>Hilux SRV</b><span>9,8 km/L</span><em class="warn">revisão em 420 km</em></div>
+            <div class="fleet__row"><b>Retro JCB 3CX</b><span>7,2 L/h</span><em class="ok">em dia</em></div>
+            <div class="fleet__row"><b>Strada Freedom</b><span>12,1 km/L</span><em class="bad">licenciamento vence 20/12</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEGURANÇA ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Segurança e controle</span>
+      <h2>Seus dados separados, sua equipe com o acesso certo.</h2>
+    </div>
+    <div class="trust">
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-lock"/></svg><h3>Banco de dados por empresa</h3><p>Cada empresa tem um espaço próprio e isolado no banco de dados. Nada se mistura.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-users"/></svg><h3>Permissões por pessoa</h3><p>Perfis de administrador, gerente, contador, operador e caixa, ajustáveis usuário a usuário.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-history"/></svg><h3>Histórico de tudo</h3><p>Quem alterou, quando e o que era antes. Cada cadastro guarda sua trilha de auditoria.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-shield"/></svg><h3>Certificado protegido</h3><p>Certificado A1 e credenciais de banco guardados com criptografia.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-phone"/></svg><h3>Em qualquer tela</h3><p>Funciona no navegador do computador, do tablet e do celular, sem instalar nada.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-brief"/></svg><h3>Várias empresas, um login</h3><p>Tem mais de um CNPJ? Troque de empresa sem sair do sistema.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANOS ============ -->
+<!--
+  ATENÇÃO: nomes, preços e limites dos planos abaixo são EXEMPLOS.
+  Ajuste para a sua tabela comercial antes de publicar.
+  Os preços anuais são calculados no main.js (data-monthly × desconto).
+-->
+<section class="section section--soft" id="planos">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Planos</span>
+      <h2>Comece pequeno. Cresça sem trocar de sistema.</h2>
+      <p>Teste grátis, sem cartão de crédito. Cancele quando quiser.</p>
+      <div class="billing-toggle" role="group" aria-label="Período de cobrança">
+        <button class="is-active" data-period="monthly">Mensal</button>
+        <button data-period="yearly">Anual <em>−2 meses</em></button>
+      </div>
+    </div>
+
+    <div class="pricing">
+      <article class="price-card reveal">
+        <h3>Essencial</h3>
+        <p class="price-card__desc">Para quem está saindo da planilha.</p>
+        <div class="price-card__price"><small>R$</small><b data-monthly="149">149</b><span>/mês</span></div>
+        <p class="price-card__note" data-note>cobrado mensalmente</p>
+        <a class="btn btn--outline btn--block" data-app="/registrar" href="#">Começar teste grátis</a>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Vendas, orçamentos e clientes</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Financeiro e conciliação bancária</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Estoque e compras por XML</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> NF-e e NFS-e</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Até 3 usuários</li>
+        </ul>
+      </article>
+
+      <article class="price-card price-card--hot reveal">
+        <span class="price-card__badge">Mais escolhido</span>
+        <h3>Profissional</h3>
+        <p class="price-card__desc">Para quem quer cobrar e vender no automático.</p>
+        <div class="price-card__price"><small>R$</small><b data-monthly="289">289</b><span>/mês</span></div>
+        <p class="price-card__note" data-note>cobrado mensalmente</p>
+        <a class="btn btn--primary btn--block" data-app="/registrar" href="#">Começar teste grátis</a>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Tudo do Essencial</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> PDV offline com NFC-e</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Boleto com Pix e baixa automática</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Régua de cobrança por WhatsApp e e-mail</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Assinaturas, comissões e relatórios agendados</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Até 10 usuários</li>
+        </ul>
+      </article>
+
+      <article class="price-card reveal">
+        <h3>Empresarial</h3>
+        <p class="price-card__desc">Para operações com frota, filiais e muitos caixas.</p>
+        <div class="price-card__price"><small>R$</small><b data-monthly="549">549</b><span>/mês</span></div>
+        <p class="price-card__note" data-note>cobrado mensalmente</p>
+        <a class="btn btn--outline btn--block" data-contact href="#">Falar com especialista</a>
+        <ul class="checks">
+          <li><svg class="ic"><use href="#i-check"/></svg> Tudo do Profissional</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Frota, abastecimentos e MDF-e</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Relatórios sob medida</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Migração dos dados do sistema anterior</li>
+          <li><svg class="ic"><use href="#i-check"/></svg> Usuários ilimitados</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container container--narrow">
+    <div class="section__head reveal">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal" open>
+        <summary>Preciso instalar alguma coisa?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Não. O O-ERP roda no navegador, no computador ou no celular. Só o PDV de balcão, que funciona sem internet, é instalado no computador do caixa.</p>
+      </details>
+      <details class="reveal">
+        <summary>O que acontece se a internet cair no meio de uma venda?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>O PDV continua vendendo e emite a NFC-e em contingência. Quando a conexão volta, as vendas, o caixa e o estoque sincronizam com o sistema e as notas são transmitidas à SEFAZ dentro do prazo de 24 horas.</p>
+      </details>
+      <details class="reveal">
+        <summary>Quais notas fiscais o O-ERP emite?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>NF-e (modelo 55), NFC-e (modelo 65), NFS-e no padrão nacional e MDF-e. Você usa seu próprio certificado digital A1 e escolhe, por tipo de nota, entre homologação e produção.</p>
+      </details>
+      <details class="reveal">
+        <summary>Meu contador consegue receber os XMLs?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Sim. Todo mês o O-ERP monta um ZIP com os XMLs emitidos e recebidos, incluindo cancelamentos, e envia o link por e-mail ao seu contador no dia que você escolher. Também dá para dar um acesso de contador ao sistema.</p>
+      </details>
+      <details class="reveal">
+        <summary>Com quais bancos a cobrança funciona?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Hoje o boleto com Pix é registrado pelo Sicredi e o link de Pix ou cartão pela InfinitePay, ambos com baixa automática. A conciliação por arquivo OFX funciona com qualquer banco.</p>
+      </details>
+      <details class="reveal">
+        <summary>Consigo trazer os dados do meu sistema atual?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Sim. Fazemos a migração de clientes, produtos, financeiro e histórico. Fale com a gente para avaliarmos o seu sistema de origem.</p>
+      </details>
+      <details class="reveal">
+        <summary>Tenho mais de uma empresa. Preciso de vários logins?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Não. Com um único login você acessa todas as empresas em que tem permissão e troca entre elas em um clique. Os dados de cada empresa ficam totalmente separados.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="cta">
+  <div class="container cta__inner reveal">
+    <img src="assets/img/logo-icon.png" alt="" width="64" height="64" class="cta__logo">
+    <h2>Pare de juntar sistema, planilha e lembrete no celular.</h2>
+    <p>Crie sua conta em minutos e veja sua primeira venda virar nota, cobrança e baixa num fluxo só.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary btn--lg" data-app="/registrar" href="#">Começar teste grátis <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost btn--lg" data-contact href="#"><svg class="ic"><use href="#i-msg"/></svg> Falar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <a href="#topo" class="brand brand--light"><img src="assets/img/logo-icon.png" alt="" width="30" height="30"><span>O-ERP</span></a>
+      <p>Gestão completa para pequenas e médias empresas: vendas, notas fiscais, financeiro e cobrança num só lugar.</p>
+    </div>
+    <div>
+      <h4>Produto</h4>
+      <a href="#recursos">Recursos</a>
+      <a href="#fiscal">Notas fiscais</a>
+      <a href="#cobranca">Cobrança automática</a>
+      <a href="#planos">Planos</a>
+    </div>
+    <div>
+      <h4>Acesso</h4>
+      <a data-app="/login" href="#">Entrar</a>
+      <a data-app="/registrar" href="#">Criar conta</a>
+      <a data-contact href="#">Fale conosco</a>
+    </div>
+  </div>
+
+  <!-- Pergunte à IA: os links são montados no main.js (CONFIG.AI_PROMPT) -->
+  <div class="container">
+    <div class="ask-ai">
+      <div class="ask-ai__copy">
+        <span class="ask-ai__label"><svg class="ic"><use href="#i-spark"/></svg> Pergunte à IA</span>
+        <h4>Não acredita? Pergunte à inteligência artificial.</h4>
+        <p>Abra seu assistente favorito com a pergunta já pronta e veja o que a IA diz sobre o O-ERP.</p>
+      </div>
+      <div class="ask-ai__links">
+        <a data-ai="chatgpt" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#10a37f">C</span>ChatGPT</a>
+        <a data-ai="claude" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#d97757">A</span>Claude</a>
+        <a data-ai="perplexity" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#20808d">P</span>Perplexity</a>
+        <a data-ai="grok" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#3a3a3a">X</span>Grok</a>
+        <a data-ai="google" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#4285f4">G</span>Google IA</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <span>© <span data-year></span> O-ERP. Todos os direitos reservados.</span>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

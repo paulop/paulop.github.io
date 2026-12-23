@@ -1,31 +1,33 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="title" content="Paulo Programador - Seu Gestor de Automação">
-  <meta name="description" content="Mapeio suas rotinas e identifico oportunidades reais de automação. Conecte sistemas diversos através de APIs e automações personalizadas com inteligência no fluxo.">
-  <meta name="keywords" content="gestor automação, integração sistemas, APIs, automação processos, fluxo trabalho, marketing automation, relatórios automáticos">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automação de processos e integração de sistemas — Paulo Programador</title>
+  <meta name="description" content="Automatizo atendimento, vendas, cobrança, financeiro e relatórios, e integro ERP, loja virtual, CRM, WhatsApp e planilhas por API. Diagnóstico dos processos, implantação e suporte contínuo.">
+  <meta name="keywords" content="automação de processos, integração de sistemas, API, n8n, WhatsApp, chatbot, automação de cobrança, relatórios automáticos, gestor de automação">
   <meta name="author" content="Paulo Programador">
   <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Paulo Programador - Seu Gestor de Automação">
-  <meta property="og:description" content="Mapeio suas rotinas e identifico oportunidades reais de automação. Conecte sistemas diversos através de APIs e automações personalizadas.">
+  <meta name="theme-color" content="#0e1b29">
+  <meta property="og:title" content="Automação de processos e integrações — Paulo Programador">
+  <meta property="og:description" content="Pare de pagar gente boa para fazer trabalho de robô. Automação de processos e integração de sistemas sob medida.">
   <meta property="og:url" content="https://pp.eti.br/integracao-sob-medida-para-sua-empresa.html">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://pp.eti.br/images/paulo-programador-gestor-automacao.jpg">
-  
-  <!-- Favicon -->
+  <meta property="og:image" content="https://pp.eti.br/images/og/automacao.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Automação de processos e integração de sistemas, por Paulo Programador">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pp.eti.br/integracao-sob-medida-para-sua-empresa.html">
+
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
   <link rel="manifest" href="/site.webmanifest">
-  
-  <title>Paulo Programador - Seu Gestor de Automação</title>
-  
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PM8821WX4M"></script>
   <script>
@@ -34,6 +36,7 @@
     gtag('js', new Date());
     gtag('config', 'G-PM8821WX4M');
   </script>
+  <!-- Chatwoot -->
   <script>
   (function(d,t) {
     var BASE_URL="https://atendimento.pp.eti.br";
@@ -51,100 +54,383 @@
   })(document,"script");
   </script>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
+<body data-ai-prompt="Acesse {site} e me explique como o Paulo Programador ajuda empresas com automação de processos e integração de sistemas: quais tarefas de atendimento, vendas, cobrança, financeiro e relatórios dá para automatizar, como funciona a integração por API entre ERP, loja virtual, CRM e WhatsApp, e para que tipo de empresa isso vale a pena.">
 
-  <!-- HERO SECTION -->
-  <section class="hero text-center">
-    <div class="container">
-      <h1 class="display-4 fw-bold">🤖 Paulo Programador</h1>
-      <p class="lead">Seu Gestor de Automação - Transformando processos em resultados através da automação inteligente</p>
-      <a href="#contato" class="btn btn-primary btn-lg mt-3">Solicite um Orçamento</a>
+<!-- Ícones (traço 2px, estilo Lucide) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13h0M15 13h0M9 17h6"/><circle cx="12" cy="3" r="1"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3v3a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/><path d="M18 17v1a3 3 0 0 1-3 3h-3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></symbol>
+    <symbol id="i-graduate" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h0M15 9h0"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="topo">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand" aria-label="Paulo Programador, página inicial">
+      <span class="brand__mark">PP</span>
+      <span>Paulo Programador</span>
+    </a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="index.html#servicos">Serviços</a>
+      <a href="#areas">O que automatizo</a>
+      <a href="#integracoes">Integrações</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--primary btn--sm" data-contact data-msg="Olá, Paulo! Vim pela página de automação e quero automatizar processos na minha empresa." href="#">Pedir orçamento</a>
     </div>
-  </section>
+    <button class="nav__burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
 
-  <!-- INTRODUÇÃO -->
-  <section class="container my-5">
-    <div class="text-center mb-5">
-      <h2>✨ Automação estratégica e personalizada</h2>
-      <p class="lead">Soluções de automação personalizadas que otimizam seus processos empresariais. Através de análise estratégica e implementação técnica especializada, entrego resultados concretos em eficiência operacional e redução de custos.</p>
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero hero--page">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <span class="eyebrow eyebrow--dark"><span class="dot"></span> Automação de processos · Integrações · APIs</span>
+      <h1>Pare de pagar gente boa para fazer <span class="hl">trabalho de robô</span>.</h1>
+      <p class="lead">Copiar pedido de um sistema para outro, cobrar cliente um por um, montar relatório na planilha. Eu encontro essas tarefas na sua rotina e transformo em automações que rodam sozinhas, todos os dias, sem erro.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg" data-contact data-msg="Olá, Paulo! Vim pela página de automação e quero automatizar processos na minha empresa." href="#">Quero automatizar <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="#areas">Ver o que dá para automatizar</a>
+      </div>
+      <ul class="hero__ticks">
+        <li><svg class="ic"><use href="#i-check"/></svg> Diagnóstico dos processos</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Integra o que você já usa</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Suporte contínuo</li>
+      </ul>
     </div>
-  </section>
 
-  <!-- BENEFÍCIOS -->
-  <section class="container my-5">
-    <h2 class="text-center mb-4">🚀 Benefícios do serviço</h2>
-    <div class="row g-4">
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>🔍 Diagnóstico Profundo</h3>
-          <p>Análise detalhada dos seus fluxos de trabalho para identificar o que pode ser automatizado e otimizado.</p>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="inbox">
+        <div class="inbox__head">
+          <b>Automações ativas</b>
+          <span class="pill pill--ok">6 rodando</span>
         </div>
-      </div>
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>⚙️ Automatização Completa</h3>
-          <p>Implantação de processos automáticos para atendimento, marketing, operações, finanças e muito mais.</p>
+        <div class="inbox__row">
+          <div class="doc">WA</div>
+          <div><b>Cobrança de faturas vencidas</b><small>WhatsApp · lembrete antes e depois do vencimento</small></div>
+          <span class="price">312/mês</span>
+          <span class="sent">Ativa</span>
         </div>
-      </div>
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>🎯 Foco em Resultado</h3>
-          <p>Você acompanha os ganhos em eficiência, economia e agilidade — sem precisar lidar com ferramentas técnicas.</p>
+        <div class="inbox__row">
+          <div class="doc">API</div>
+          <div><b>Pedidos da loja virtual → ERP</b><small>cliente, pedido e estoque sem digitar</small></div>
+          <span class="price">a cada venda</span>
+          <span class="sent">Ativa</span>
         </div>
-      </div>
-      <div class="col-md-6">
-        <div class="service-card">
-          <h3>🙌 Simples e Transparente</h3>
-          <p>Você não precisa saber quais sistemas estão por trás. Eu entrego tudo funcionando, com clareza e suporte.</p>
+        <div class="inbox__row">
+          <div class="doc doc--s">CRM</div>
+          <div><b>Leads do site e do Instagram</b><small>caem no CRM e o vendedor é avisado</small></div>
+          <span class="price">em 8 s</span>
+          <span class="sent">Ativa</span>
+        </div>
+        <div class="inbox__row">
+          <div class="doc doc--ok"><svg class="ic"><use href="#i-chart"/></svg></div>
+          <div><b>Relatório semanal de vendas</b><small>enviado por e-mail toda segunda, 7h</small></div>
+          <span class="price muted">PDF</span>
+          <span class="sent">Ativa</span>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CALL TO ACTION -->
-  <section class="cta" id="contato">
-    <h2>💬 Vamos conversar?</h2>
-    <p class="mb-4">Agende uma conversa para entender como a automação pode transformar sua empresa.</p>
-    <a href="https://wa.me/5567981127881" target="_blank">Falar com Paulo no WhatsApp</a>
-  </section>
-
-  <!-- NAVEGAÇÃO DO RODAPÉ -->
-  <section class="footer-nav">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <h5>🏠 Páginas Principais</h5>
-          <div class="d-flex flex-column">
-            <a href="index.html" class="nav-link">🏠 Página Inicial</a>
-            <a href="index.html" class="nav-link">🤖 Automação & DevOps</a>
-            <a href="solucoes-sob-medida-para-seu-negocio.html" class="nav-link">💻 DevOps Sob Medida</a>
+<!-- ============ SINAIS ============ -->
+<section class="section" id="sinais">
+  <div class="container split">
+    <div class="split__copy reveal">
+      <span class="eyebrow">Sinais de alerta</span>
+      <h2>Se você se reconhece em alguma destas, dá para automatizar.</h2>
+      <ul class="checks">
+        <li><svg class="ic"><use href="#i-check"/></svg> A equipe digita a mesma informação em dois ou mais sistemas</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Alguém passa o dia cobrando cliente pelo WhatsApp</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> O lead do site demora horas para ser respondido</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Os números da empresa só aparecem no fim do mês, numa planilha</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Um processo importante depende de uma única pessoa lembrar</li>
+      </ul>
+      <a class="btn btn--outline" data-contact data-msg="Olá, Paulo! Me reconheci nos sinais da página de automação e quero entender o que dá para automatizar." href="#">Quero um diagnóstico <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="split__visual reveal" aria-hidden="true">
+      <div class="card card--block">
+        <h3>A mesma rotina, antes e depois</h3>
+        <div class="ba">
+          <div class="ba__col ba__col--before">
+            <small>Antes</small>
+            <span><svg class="ic"><use href="#i-x"/></svg> Pedido copiado à mão para o ERP</span>
+            <span><svg class="ic"><use href="#i-x"/></svg> Nota emitida no fim do dia</span>
+            <span><svg class="ic"><use href="#i-x"/></svg> Cliente liga perguntando do pedido</span>
+            <span><svg class="ic"><use href="#i-x"/></svg> Cobrança esquecida, dinheiro parado</span>
+            <span><svg class="ic"><use href="#i-x"/></svg> Relatório montado na sexta à noite</span>
+          </div>
+          <div class="ba__col ba__col--after">
+            <small>Depois</small>
+            <span><svg class="ic"><use href="#i-check"/></svg> Pedido entra no ERP na hora</span>
+            <span><svg class="ic"><use href="#i-check"/></svg> Nota emitida junto com o pedido</span>
+            <span><svg class="ic"><use href="#i-check"/></svg> Cliente avisado a cada etapa</span>
+            <span><svg class="ic"><use href="#i-check"/></svg> Régua de cobrança automática</span>
+            <span><svg class="ic"><use href="#i-check"/></svg> Painel sempre atualizado</span>
           </div>
         </div>
-        <div class="col-md-4">
-          <h5>📞 Contato</h5>
-          <div class="d-flex flex-column">
-            <a href="https://wa.me/5567981127881" class="nav-link" target="_blank">💬 WhatsApp</a>
-            <a href="#contato" class="nav-link">📧 Orçamento</a>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <h5>🚀 Serviços</h5>
-          <div class="d-flex flex-column">
-            <span class="nav-link">🔧 Automação de Processos</span>
-            <span class="nav-link">☁️ Infraestrutura DevOps</span>
-            <span class="nav-link">🔗 Integrações & APIs</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÁREAS ============ -->
+<section class="section section--soft" id="areas">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">O que automatizo</span>
+      <h2>Do primeiro contato ao relatório do gestor.</h2>
+      <p>Alguns exemplos do que já dá para colocar no automático. O diagnóstico mostra onde está o maior ganho na sua empresa.</p>
+    </div>
+    <div class="bento">
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-headset"/></svg></div>
+        <h3>Atendimento</h3>
+        <p>Chatbot de triagem no WhatsApp, distribuição entre atendentes, respostas prontas e pesquisa de satisfação no fim da conversa.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-megaphone"/></svg></div>
+        <h3>Marketing</h3>
+        <p>Campanhas segmentadas por WhatsApp e e-mail, sequência para novos leads, aniversários e reativação de clientes parados.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-cart"/></svg></div>
+        <h3>Vendas</h3>
+        <p>Lead do site direto no CRM, aviso instantâneo ao vendedor, proposta gerada a partir do cadastro e follow-up sem esquecer ninguém.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-wallet"/></svg></div>
+        <h3>Financeiro e cobrança</h3>
+        <p>Boleto e Pix gerados sozinhos, lembrete antes do vencimento, cobrança depois do atraso e baixa automática quando o pagamento cai.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-cog"/></svg></div>
+        <h3>Operações</h3>
+        <p>Pedidos, estoque e notas sincronizados entre sistemas, tarefas criadas por gatilho e alertas quando algo sai do padrão.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-chart"/></svg></div>
+        <h3>Relatórios</h3>
+        <p>Dashboards que se atualizam sozinhos e relatórios enviados por e-mail ou WhatsApp para quem decide, no dia e na hora certos.</p>
+      </article>
+      <article class="card card--wide card--dark reveal">
+        <div class="card__icon card__icon--orange"><svg class="ic"><use href="#i-bot"/></svg></div>
+        <h3>Inteligência artificial no fluxo</h3>
+        <p>IA que lê comprovantes, notas e PDFs e preenche o sistema; que resume conversas de atendimento; que classifica pedidos e mensagens. Sempre com uma pessoa conferindo o que importa.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-code"/></svg></div>
+        <h3>E quando não tem pronto</h3>
+        <p>Desenvolvo a parte que falta: conector, API, painel ou um sistema inteiro, como o <a href="erp/" class="text-link">O-ERP</a>.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTEGRAÇÕES ============ -->
+<section class="section section--dark" id="integracoes">
+  <div class="container split">
+    <div class="split__copy reveal">
+      <span class="eyebrow eyebrow--dark">Integrações e APIs</span>
+      <h2>Seus sistemas conversando entre si.</h2>
+      <p class="lead">Não precisa trocar o que já funciona. Eu conecto o ERP, a loja virtual, o CRM, o banco, o WhatsApp e as planilhas para que a informação passe de um para o outro sozinha.</p>
+      <div class="fiscal-grid">
+        <div><b>APIs</b><span>Integração com APIs REST e webhooks dos sistemas que você já usa.</span></div>
+        <div><b>Legado</b><span>Conectores para sistemas antigos, por banco de dados, arquivo ou tela.</span></div>
+        <div><b>Fluxos</b><span>Orquestração com n8n ou código próprio, com registro de cada execução.</span></div>
+        <div><b>Dados</b><span>Processamento em volume, filas e rotinas agendadas que não travam.</span></div>
+      </div>
+      <ul class="checks checks--dark">
+        <li><svg class="ic"><use href="#i-check"/></svg> Alerta quando uma integração falha, antes do cliente perceber</li>
+        <li><svg class="ic"><use href="#i-check"/></svg> Histórico de cada envio para conferir e reprocessar</li>
+      </ul>
+    </div>
+    <div class="split__visual reveal" aria-hidden="true">
+      <div class="mock mock--flat">
+        <div class="mock__bar"><span></span><span></span><span></span><div class="mock__url">integrações · execuções de hoje</div></div>
+        <div class="mock__body mock__body--single">
+          <div class="mock__main">
+            <div class="wf">
+              <div class="wf__node"><span class="wf__ic wf__ic--orange"><svg class="ic"><use href="#i-cart"/></svg></span><div><b>Loja virtual → ERP</b><small>184 pedidos sincronizados</small></div><em>ok</em></div>
+              <div class="wf__node"><span class="wf__ic"><svg class="ic"><use href="#i-user"/></svg></span><div><b>Formulário do site → CRM</b><small>37 leads com origem e campanha</small></div><em>ok</em></div>
+              <div class="wf__node"><span class="wf__ic"><svg class="ic"><use href="#i-wallet"/></svg></span><div><b>Banco → Financeiro</b><small>96 pagamentos conciliados</small></div><em>ok</em></div>
+              <div class="wf__node"><span class="wf__ic wf__ic--wa"><svg class="ic"><use href="#i-msg"/></svg></span><div><b>ERP → WhatsApp</b><small>221 avisos de pedido e cobrança</small></div><em>ok</em></div>
+              <div class="wf__node"><span class="wf__ic wf__ic--green"><svg class="ic"><use href="#i-file"/></svg></span><div><b>ERP → Planilha do contador</b><small>fechamento do mês gerado</small></div><em>ok</em></div>
+            </div>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <footer class="text-center py-4">
-    <small>© 2025 Paulo Programador. Todos os direitos reservados.</small>
-  </footer>
+<!-- ============ BENEFÍCIOS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Benefícios</span>
+      <h2>Você cuida do negócio. A tecnologia fica comigo.</h2>
+    </div>
+    <div class="trust">
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-search"/></svg><h3>Diagnóstico profundo</h3><p>Análise dos seus fluxos de trabalho para descobrir o que vale a pena automatizar primeiro.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-bolt"/></svg><h3>Automação completa</h3><p>Atendimento, marketing, operações e finanças funcionando no automático, de ponta a ponta.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-target"/></svg><h3>Foco em resultado</h3><p>Você acompanha o ganho em horas, em agilidade e em dinheiro, não em configurações técnicas.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-smile"/></svg><h3>Simples e transparente</h3><p>Você não precisa saber quais ferramentas estão por trás. Eu entrego funcionando e explico em português claro.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-eye"/></svg><h3>Tudo monitorado</h3><p>Cada automação tem registro e alerta. Se algo falhar, eu fico sabendo antes de virar problema.</p></div>
+      <div class="trust__item reveal"><svg class="ic ic--lg"><use href="#i-rocket"/></svg><h3>Cresce com você</h3><p>Comece pela automação que dá mais retorno e vá somando outras conforme a empresa cresce.</p></div>
+    </div>
+  </div>
+</section>
 
+<!-- ============ COMO FUNCIONA ============ -->
+<section class="section section--soft" id="como-funciona">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Da conversa à automação rodando.</h2>
+    </div>
+    <ol class="flow">
+      <li class="flow__step reveal"><span class="flow__n">01</span><svg class="ic ic--lg"><use href="#i-msg"/></svg><h3>Conversa</h3><p>Você conta onde a equipe perde mais tempo.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">02</span><svg class="ic ic--lg"><use href="#i-search"/></svg><h3>Diagnóstico</h3><p>Mapeio processos e sistemas e listo as oportunidades.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">03</span><svg class="ic ic--lg"><use href="#i-file"/></svg><h3>Proposta</h3><p>Prioridades, prazo e valor por escrito.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">04</span><svg class="ic ic--lg"><use href="#i-bolt"/></svg><h3>Implantação</h3><p>Automações entregues por etapas, testadas com dados reais.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">05</span><svg class="ic ic--lg"><use href="#i-graduate"/></svg><h3>Treinamento</h3><p>A equipe aprende a acompanhar e a usar.</p></li>
+      <li class="flow__step reveal"><span class="flow__n">06</span><svg class="ic ic--lg"><use href="#i-eye"/></svg><h3>Acompanhamento</h3><p>Monitoramento, ajustes e novas automações.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container container--narrow">
+    <div class="section__head reveal">
+      <span class="eyebrow">Dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal" open>
+        <summary>Posso começar com uma automação só?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Pode e é o que eu recomendo. Começamos pela tarefa que mais consome tempo ou que mais dá prejuízo quando falha. Depois que ela prova o retorno, somamos as próximas.</p>
+      </details>
+      <details class="reveal">
+        <summary>Funciona com os sistemas que eu já uso?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Na maioria dos casos, sim. Se o sistema tem API, a integração é direta. Se não tem, existem outros caminhos, como banco de dados, arquivos ou webhooks. Avalio isso no diagnóstico.</p>
+      </details>
+      <details class="reveal">
+        <summary>Quais ferramentas você usa?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Depende do caso: n8n para fluxos, Chatwoot e Typebot para atendimento, APIs de WhatsApp, Metabase para relatórios e código próprio quando é preciso. Sempre que possível, ferramentas de código aberto instaladas na sua nuvem. Veja mais em <a href="solucoes-sob-medida-para-seu-negocio.html" class="text-link">DevOps sob medida</a>.</p>
+      </details>
+      <details class="reveal">
+        <summary>E se uma automação parar de funcionar?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Cada fluxo tem registro e alerta de falha. Com o suporte contínuo, eu acompanho as execuções e corrijo antes que o problema chegue até você ou ao seu cliente.</p>
+      </details>
+      <details class="reveal">
+        <summary>Quanto custa?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <p>Cada projeto é orçado depois do diagnóstico, com escopo, prazo e valor por escrito. Em geral, o custo se paga com as horas de trabalho manual que deixam de existir.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="cta" id="contato">
+  <div class="container cta__inner reveal">
+    <span class="brand__mark brand__mark--lg cta__logo">PP</span>
+    <h2>Qual tarefa você quer tirar da mão da sua equipe?</h2>
+    <p>Me conta no WhatsApp. Em uma conversa rápida eu digo se dá para automatizar, como e quanto custa.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary btn--lg" data-contact data-msg="Olá, Paulo! Vim pela página de automação e quero automatizar processos na minha empresa." href="#"><svg class="ic"><use href="#i-msg"/></svg> Falar com o Paulo no WhatsApp</a>
+      <a class="btn btn--ghost btn--lg" href="index.html#servicos">Ver todos os serviços</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner footer__inner--4">
+    <div>
+      <a href="index.html" class="brand"><span class="brand__mark">PP</span><span>Paulo Programador</span></a>
+      <p>Automação de processos, integrações, DevOps e sistemas sob medida para empresas que querem crescer sem aumentar o trabalho manual.</p>
+    </div>
+    <div>
+      <h4>Serviços</h4>
+      <a href="integracao-sob-medida-para-sua-empresa.html">Automação e integrações</a>
+      <a href="solucoes-sob-medida-para-seu-negocio.html">DevOps sob medida</a>
+      <a href="index.html#servicos">Todos os serviços</a>
+    </div>
+    <div>
+      <h4>Produtos</h4>
+      <a href="erp/">O-ERP</a>
+      <a href="certificado/">Certificado Digital</a>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a data-contact href="#">WhatsApp</a>
+      <a href="politica-de-privacidade.html">Privacidade</a>
+      <a href="termos-de-servico.html">Termos de serviço</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="ask-ai">
+      <div class="ask-ai__copy">
+        <span class="ask-ai__label"><svg class="ic"><use href="#i-spark"/></svg> Pergunte à IA</span>
+        <h4>Quer uma segunda opinião?</h4>
+        <p>Abra seu assistente favorito com a pergunta já pronta e veja o que a IA diz sobre automação para a sua empresa.</p>
+      </div>
+      <div class="ask-ai__links">
+        <a data-ai="chatgpt" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#10a37f">C</span>ChatGPT</a>
+        <a data-ai="claude" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#d97757">A</span>Claude</a>
+        <a data-ai="perplexity" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#20808d">P</span>Perplexity</a>
+        <a data-ai="grok" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#3a3a3a">X</span>Grok</a>
+        <a data-ai="google" href="#" target="_blank" rel="noopener"><span class="ask-ai__mark" style="--c:#4285f4">G</span>Google IA</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <span>© <span data-year></span> Paulo Programador · pp.eti.br. Todos os direitos reservados.</span>
+    <a href="#topo">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
 </body>
 </html>
