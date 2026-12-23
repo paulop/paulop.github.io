@@ -515,6 +515,45 @@ button { font: inherit; cursor: pointer; }
 .section--dark .section__head p { color: rgba(255,255,255,.65); }
 .footer__inner--4 { grid-template-columns: 2fr 1fr 1fr 1fr; }
 .card--block { width: 100%; }
+
+/* Página de links (bio) */
+.bio { position: relative; min-height: 100vh; overflow: hidden; color: #fff; background: radial-gradient(120% 70% at 80% 0%, #1d3a5c 0%, var(--ink) 60%) var(--ink); }
+.bio .hero__glow { right: -320px; top: -380px; }
+.bio__inner { position: relative; width: min(480px, 100% - 36px); margin-inline: auto; padding: 56px 0 40px; display: grid; gap: 14px; }
+.bio__head { display: grid; justify-items: center; text-align: center; gap: 10px; margin-bottom: 10px; }
+.bio__avatar { width: 92px; height: 92px; border-radius: 28px; font-size: 34px; box-shadow: 0 0 0 8px rgba(255,255,255,.04), 0 0 0 18px rgba(255,255,255,.025), 0 14px 30px -10px rgba(242,107,29,.7); margin-bottom: 8px; }
+.bio__head h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+.bio__head p { color: rgba(255,255,255,.7); font-size: 16px; max-width: 360px; }
+.bio__status { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #ffd6bd; background: rgba(242,107,29,.12); border: 1px solid rgba(242,107,29,.28); padding: 5px 12px; border-radius: 999px; }
+.bio__status .dot { width: 8px; height: 8px; border-radius: 50%; background: #25d366; box-shadow: 0 0 0 4px rgba(37,211,102,.22); }
+.bio__link {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center;
+  padding: 14px 16px; border-radius: 18px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1);
+  transition: background .2s, border-color .2s, transform .2s;
+}
+.bio__link:hover { background: rgba(255,255,255,.09); border-color: rgba(255,255,255,.22); transform: translateY(-2px); }
+.bio__link b { display: block; font-size: 16px; line-height: 1.3; }
+.bio__link small { display: block; font-size: 13.5px; color: rgba(255,255,255,.6); line-height: 1.4; margin-top: 2px; }
+.bio__link > .ic { color: rgba(255,255,255,.5); transition: transform .2s, color .2s; }
+.bio__link:hover > .ic { transform: translateX(3px); color: #fff; }
+.bio__ic { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: rgba(255,255,255,.08); color: #fff; }
+.bio__ic .ic { width: 22px; height: 22px; }
+.bio__ic img { width: 46px; height: 46px; border-radius: 50%; }
+.bio__ic--orange { background: linear-gradient(135deg, var(--orange-2), var(--orange)); }
+.bio__ic--wa { background: #25d366; }
+.bio__link--main { background: linear-gradient(135deg, var(--orange-2), var(--orange)); border-color: transparent; box-shadow: 0 14px 30px -12px rgba(242,107,29,.8); }
+.bio__link--main:hover { background: linear-gradient(135deg, #ff9752, #f47a2f); border-color: transparent; }
+.bio__link--main small { color: rgba(255,255,255,.85); }
+.bio__link--main .bio__ic { background: rgba(255,255,255,.2); }
+.bio__link--main > .ic { color: #fff; }
+.bio__tag { display: inline-block; vertical-align: middle; margin-left: 6px; font-size: 10.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; background: var(--orange); color: #fff; }
+.bio__label { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.45); margin: 12px 0 0 4px; }
+.bio__social { display: flex; justify-content: center; gap: 12px; margin-top: 14px; }
+.bio__social a { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); color: rgba(255,255,255,.85); transition: background .2s, transform .2s; }
+.bio__social a:hover { background: rgba(255,255,255,.12); transform: translateY(-2px); }
+.bio__social .ic { width: 20px; height: 20px; }
+.bio__foot { text-align: center; font-size: 13px; color: rgba(255,255,255,.4); margin-top: 18px; }
+.bio__foot a:hover { color: #fff; }
 .mock--flat, .hero__visual:hover .mock--flat { transform: none; width: 100%; }
 .text-link { color: var(--orange); font-weight: 700; }
 .text-link:hover { text-decoration: underline; }
